@@ -10,8 +10,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "fe70309257aef451fe36b87d1ea9ce69a12b6acb6c9bc5fcd2d611a7b3d48c1e",
-      "bytes": 3725
+      "sha256": "e48f1e4afb702d7cda461dc626c421aa2c7f77f46d36333eb456a65359a2e8e4",
+      "bytes": 3801
     },
     {
       "path": "media/sharing-config.json",
@@ -230,8 +230,8 @@
     },
     {
       "path": "src/web-export/index.js",
-      "sha256": "d752d9207d7e3e8c24701a0343ed4a9e2372b07bad085f4a1eb5a9b9d7d3e69e",
-      "bytes": 28119
+      "sha256": "3d8580dcc9175f19e1e76040f3d6b8a10b42fd7e6facbf5f1b86f13f8781dd14",
+      "bytes": 28370
     },
     {
       "path": "src/web-export/libraries.js",
@@ -324,5 +324,5 @@
       "bytes": 1796
     }
   ],
-  "closureSha256": "903b16f32bdff288a43a46ae2ad89f4fda1a0c5ead89089185816eecbc30b5f5"
+  "closureSha256": "2935afe4f05b34bd39326897147c0ba725bc4d7555059aef5b3819554e8aaf74"
 }
